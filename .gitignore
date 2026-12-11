@@ -1,0 +1,7 @@
+# 개인 정보와 조사 결과는 올리지 않는다 (예시 결과는 outputs/예시-*.md만 올림)
+profile/profile.md
+profile/profile.backup.md
+outputs/*
+!outputs/.gitkeep
+!outputs/예시-*.md
+.env
