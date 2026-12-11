@@ -7,4 +7,5 @@ profile/watchlist.md
 outputs/*
 !outputs/.gitkeep
 !outputs/예시-*.md
+!outputs/예시-*.html
 .env
